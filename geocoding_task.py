@@ -62,8 +62,9 @@ class GeocodingTask(QgsTask):
                     rust_data = rust_batch[idx]
                     x_coord = result.pobierz_x() if result.pobierz_x() is not None else 0.0
                     y_coord = result.pobierz_y() if result.pobierz_y() is not None else 0.0
-                    
-                    feat.setAttributes([rust_data[0], rust_data[1], rust_data[2], rust_data[3], x_coord, y_coord])
+                    registration_plot_number = result.pobierz_dzialke() if result.pobierz_dzialke() is not None else "Brak"
+
+                    feat.setAttributes([rust_data[0], rust_data[1], rust_data[2], rust_data[3], x_coord, y_coord, registration_plot_number])
                     
                     if isinstance(result, geokoder_rust.TypGeometrii.Punkt):
                         self.points.append(feat)

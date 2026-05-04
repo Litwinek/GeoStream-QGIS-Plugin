@@ -147,7 +147,7 @@ class PluginDialog(QDialog):
             self.iface.messageBar().pushWarning("GeoStream", f"Zapisano {len(errors)} błędów.")
 
         if points:
-            layer = QgsVectorLayer("Point?crs=epsg:2180&field=Miasto:string&field=Ulica:string&field=Numer:string&field=Kod:string&field=X_92:double&field=Y_92:double", "Zgeokodowane Adresy", "memory")
+            layer = QgsVectorLayer("Point?crs=epsg:2180&field=Miasto:string&field=Ulica:string&field=Numer:string&field=Kod:string&field=X_92:double&field=Y_92:double&field=Nr_Dzialki:string", "Zgeokodowane Adresy", "memory")
             layer.dataProvider().addFeatures(points)
             QgsProject.instance().addMapLayer(layer)
 

@@ -2,7 +2,7 @@
 name=GeoStream UUG
 qgisMinimumVersion=3.0
 description=Wydajny geokoder GUGiK
-version=1.1
+version=1.2
 author=Litwin0s
 email=freeny@wp.pl
 about=Wtyczka geokodująca adresy.
