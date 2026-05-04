@@ -48,7 +48,7 @@ class PluginDialog(QDialog):
         layout.addLayout(self.form_settings)
 
         # CSV File
-        self.btn_csv = QPushButton("1. Wybierz plik z adresami (.csv / .txt)")
+        self.btn_csv = QPushButton("Wybierz plik z adresami (.csv / .txt)")
         self.btn_csv.clicked.connect(self.select_csv_file)
         layout.addWidget(self.btn_csv)
 
@@ -66,7 +66,7 @@ class PluginDialog(QDialog):
         layout.addLayout(self.form_layout)
 
         # Error TXT File
-        self.btn_txt = QPushButton("2. Wybierz plik na błędy (.txt)")
+        self.btn_txt = QPushButton("Wybierz plik na błędy (.txt)")
         self.btn_txt.clicked.connect(self.select_txt_file)
         layout.addWidget(self.btn_txt)
 
