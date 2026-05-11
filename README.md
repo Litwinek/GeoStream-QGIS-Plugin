@@ -1,7 +1,7 @@
 <p align="center">
   <img src="icon.png" width="150" title="GeoStream Logo">
 </p>
-# 🌍 GeoStream: Asynchroniczny Geokoder UUG (QGIS)
+GeoStream: Asynchroniczny Geokoder UUG (QGIS)
 
 **GeoStream** to wtyczka do oprogramowania QGIS, zaprojektowana w celu optymalizacji i drastycznego przyspieszenia procesów geokodowania masowego z wykorzystaniem polskich usług przestrzennych (UUG oraz ULDK).
 
